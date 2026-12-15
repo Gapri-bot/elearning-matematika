@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayo Kali Susun! – Perkalian Bersusun Kelas 3 SD</title>
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="bar"><b>🧮 Ayo Kali Susun!</b><div class="progress flex-grow-1"><div id="pb" class="progress-bar bg-warning"></div></div><span id="lbl"></span></header>
+<main class="container py-3">
+<section class="scene" id="s1"><div class="text-center">
+<div class="mascot"><span id="mas"></span><span class="chip c1">×</span><span class="chip c2">3</span><span class="chip c3">12</span><span class="chip c4">=</span></div>
+<h1>Ayo Kali Susun!</h1><p class="lead">Belajar Perkalian Bersusun</p>
+<p><span class="badge bg-primary fs-6">Matematika</span> <span class="badge bg-success fs-6">Perkalian Bersusun</span> <span class="badge bg-danger fs-6">Kelas 3 SD</span></p></div>
+<div class="row g-3 my-2">
+<div class="col-md-4"><div class="card p-3 h-100">👀 <b>1. Baca dan perhatikan</b>Lihat penjelasan dan contoh.</div></div>
+<div class="col-md-4"><div class="card p-3 h-100">✏️ <b>2. Coba aktivitasnya</b>Isi, pasangkan, dan jawab soal cerita.</div></div>
+<div class="col-md-4"><div class="card p-3 h-100">🏆 <b>3. Kerjakan kuis</b>Jawab 10 soal dan lihat hasilmu.</div></div></div>
+<div class="text-center"><label class="fs-5">Tulis namamu: <input id="nama" class="form-control d-inline w-auto" maxlength="15" placeholder="(boleh kosong)"></label><br>
+<button class="btn btn-warning btn-lg mt-3 px-5" data-go="2">MULAI BELAJAR →</button>
+<p id="best" class="fs-5 mt-3 mb-1"></p><button id="lastbtn" class="btn btn-outline-primary" hidden>📊 Lihat Hasil Terakhir</button> <button id="clr" class="btn btn-link btn-sm text-secondary">Hapus data tersimpan</button></div></section>
+
+<section class="scene" id="s2" hidden><h2>🎯 Tujuan Belajarku</h2><div class="tip" data-tip="Yuk, kenali dulu tujuan belajar kita!"></div><p class="fs-5">Setelah belajar, aku bisa:</p>
+<ol class="goals"><li>Menjelaskan perkalian sebagai penjumlahan yang diulang.</li><li>Menyusun perkalian dua angka dengan satu angka tanpa menyimpan.</li><li>Menyelesaikan perkalian bersusun dengan menyimpan.</li><li>Menyelesaikan soal cerita perkalian bersusun.</li></ol>
+<div class="nav2"><button class="btn btn-light btn-lg" data-go="1">← Kembali</button><button class="btn btn-warning btn-lg" data-go="3">Lanjut →</button></div></section>
+
+<section class="scene" id="s3" hidden><h2>🔵 Apa itu perkalian?</h2><div class="tip" data-tip="Perkalian itu penjumlahan yang diulang!"></div>
+<div class="card p-3 mb-3"><b>Ayo tebak!</b> Ada 3 kantong, setiap kantong berisi 4 kelereng. Berapa kelereng semuanya?
+<div id="opt3" class="d-flex gap-2 my-2"><button class="btn btn-outline-primary btn-lg">7</button><button class="btn btn-outline-primary btn-lg">12</button><button class="btn btn-outline-primary btn-lg">16</button></div><div id="fb3"></div></div>
+<div class="card p-3 mb-3"><div id="bags" class="d-flex flex-wrap gap-2"></div><p id="eq" class="fs-4 fw-bold my-2"></p>
+<div><button id="add" class="btn btn-success btn-lg">➕ Tambah Kantong</button> <button id="rst" class="btn btn-outline-secondary btn-lg">↺ Ulangi</button></div></div>
+<div class="card p-3 mb-3"><b>Nilai Tempat:</b> 23 = 2 puluhan + 3 satuan<div class="d-flex align-items-end gap-2 mt-2"><span class="ten"></span><span class="ten"></span><span class="one"></span><span class="one"></span><span class="one"></span></div></div>
+<div class="alert alert-warning"><b>INGAT!</b> Pada perkalian bersusun, angka <b>satuan</b> dikalikan lebih dulu.</div>
+<div class="nav2"><button class="btn btn-light btn-lg" data-go="2">← Kembali</button><button class="btn btn-warning btn-lg" data-go="4">Lanjut →</button></div></section>
+
+<section class="scene" id="s4" hidden><h2>📘 Langkah Perkalian Bersusun</h2><div class="tip" data-tip="Ingat: mulai dari satuan, ya!"></div>
+<div class="mb-3"><button class="btn btn-primary btn-lg tab" data-ex="0">Contoh 1: tanpa menyimpan</button> <button class="btn btn-outline-primary btn-lg tab" data-ex="1">Contoh 2: dengan menyimpan</button></div>
+<div class="card p-3 mb-3 text-center"><h4 id="exh"></h4><div id="ex"></div><p id="extx" class="fs-5 fw-bold"></p>
+<div><button id="exp" class="btn btn-outline-secondary btn-lg">← Sebelumnya</button> <button id="exn" class="btn btn-success btn-lg">Langkah Berikutnya →</button> <button id="exr" class="btn btn-outline-danger btn-lg">↺ Ulangi Contoh</button></div></div>
+<div class="nav2"><button class="btn btn-light btn-lg" data-go="3">← Kembali</button><button class="btn btn-warning btn-lg" data-go="5">Lanjut →</button></div></section>
+
+<section class="scene" id="s5" hidden><h2>✏️ Susun Sendiri</h2><div class="tip" data-tip="Jangan takut salah, coba lagi!"></div><p>Isi kotak: mulai dari <b>satuan</b>, lalu <b>puluhan</b>. Soal dengan lingkaran kecil berarti ada angka yang disimpan.</p>
+<div class="card p-3 mb-3 text-center" id="lat"></div>
+<div class="nav2"><button class="btn btn-light btn-lg" data-go="4">← Kembali</button><button class="btn btn-warning btn-lg" data-go="6">Lanjut →</button></div></section>
+
+<section class="scene" id="s6" hidden><h2>🎮 Pasangkan dan Soal Cerita</h2><div class="tip" data-tip="Ayo bermain sambil berhitung!"></div>
+<h5>Pasangkan Hasilnya</h5><p>Tekan soal di kiri, lalu hasilnya di kanan.</p><div class="card p-3 mb-3" id="pair"></div>
+<h5>Soal Cerita</h5><div id="cer"></div>
+<div class="nav2"><button class="btn btn-light btn-lg" data-go="5">← Kembali</button><button class="btn btn-warning btn-lg" data-go="7">Lanjut ke Kuis →</button></div></section>
+
+<section class="scene" id="s7" hidden><h2>🏆 Kuis</h2><div class="tip" data-tip="Kamu pasti bisa! Pilih dengan teliti."></div><p class="fs-5">Pilih jawaban yang paling tepat!</p><div class="card p-3 mb-3" id="kuis"></div>
+<div class="nav2"><button id="back7" class="btn btn-light btn-lg" data-go="6">← Kembali ke Aktivitas</button></div></section>
+
+<section class="scene" id="s8" hidden><div id="hasil"></div></section>
+</main>
+<script src="js/main.js"></script><script src="js/materi.js"></script><script src="js/aktivitas.js"></script><script src="js/evaluasi.js"></script><script>go(1)</script>
+</body></html>
